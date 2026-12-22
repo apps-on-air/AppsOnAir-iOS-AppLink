@@ -1,3 +1,7 @@
+## 2.1.1
+
+* Published to the AppsOnAir CocoaPods specs repo (CocoaPods Trunk is read-only since 2 December 2026); add `source 'https://github.com/apps-on-air/cocoapods-specs.git'` and `source 'https://cdn.cocoapods.org/'` to your Podfile. No code changes.
+
 ## 2.1.0
 
 * Added iOS 27 support (UIScene lifecycle is required for apps built with the iOS 27 SDK).
